@@ -1,0 +1,8 @@
+{
+  "name": "行为管理系统-商务中心",
+  "description": "A Vue-powered mobile prototype for tracking compliance and sales representative behavior within the pharmaceutical sector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
